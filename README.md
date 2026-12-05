@@ -1,6 +1,6 @@
 <!-- Animated Wave -->
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,2,12,24&height=180&section=header&text=Hey,%20I'm%20a%2015y/o%20Developer%20🚀&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,2,12,24&height=180&section=header&text=Hey,%20I'm%20a%2016y/o%20Developer%20🚀&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
 </div>
 
 <!-- Typing Animation -->
