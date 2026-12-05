@@ -21,7 +21,7 @@
 ```python
 class YoungDeveloper:
     def __init__(self):
-        self.age = 15
+        self.age = 16
         self.role = "Full Stack Developer"
         self.location = "Building from my room 🏠"
         self.current_focus = "Creating stunning web experiences"
@@ -144,13 +144,13 @@ me.say_hi()
 
 ```javascript
 const funFacts = {
-  age: 15,
+  age: 16,
   started_coding_at: 9,
   favorite_framework: "Next.js 15+ (App Router is 🔥)",
   learning: ["Three.js", "WebGL", "Rust"],
   fun_fact: "I debug with console.log and I'm not ashamed! 😄",
   life_motto: "Age is just a number, code is eternal",
-  coffee_consumed: "0 cups (I'm 15, I drink juice 🧃)",
+  coffee_consumed: "0 cups (I'm 16, I drink juice 🧃)",
   lines_of_code: "Probably millions... or at least it feels like it!"
 };
 ```
