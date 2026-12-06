@@ -12,7 +12,7 @@
 
 I'm **Mickas**, a self-taught developer in Denmark. I build small, sharp tools for the AI agent stack — mostly the part between *"this looks useful"* and *"okay, run it."*
 
-**Currently:** [agent-permit](https://github.com/MyckasP/agent-permit) — install a skill, get the receipt first.
+**Currently:** [agent-permit](https://github.com/MyckasP/agent-permit) — install a skill, get the receipt first.<br>
 **Also building:** [Aster Client](https://aster.flyfiles.one) — a free Minecraft launcher for Windows.
 
 ---
