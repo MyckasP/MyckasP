@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mickas — I build tools for the agent era</title>
+  <desc id="desc">Creator of agent-permit, a capability review for AI agent skills and MCP servers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f9fc"/>
+      <stop offset="1" stop-color="#eef1f8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5f6d" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ff5f6d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#dfe4ef" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e5484d"/>
+      <stop offset="1" stop-color="#c62f38"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="300" fill="url(#bg)"/>
+  <rect width="640" height="300" fill="url(#grid)" opacity="0.8"/>
+  <ellipse cx="520" cy="20" rx="320" ry="200" fill="url(#glow)"/>
+
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif">
+    <text x="40" y="48" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2" fill="#667085">MICKAS · DENMARK · @MYCKASP</text>
+    <text x="40" y="128" font-size="52" font-weight="700" letter-spacing="-1.2" fill="#0b1020">I build tools for</text>
+    <text x="40" y="184" font-size="52" font-weight="700" letter-spacing="-1.2" fill="url(#accent)">the agent era.</text>
+    <text x="40" y="226" font-size="20" fill="#4b5365">Creator of agent-permit — a capability review</text>
+    <text x="40" y="252" font-size="20" fill="#4b5365">for AI agent skills and MCP servers.</text>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 <div align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-dark-mobile.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-light.svg">
     <img src="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-dark.svg" alt="Mickas — I build tools for the agent era" width="100%">
@@ -35,7 +37,7 @@ npx github:MyckasP/agent-permit ./my-skill
 > **8 of 40** repos tagged `mcp-server` pipe a remote script into a shell.
 > **0 of the 14** one-line `npx`/`uvx` installs pin a version.
 
-I went through all 40. [Here's the data →](https://github.com/MyckasP/agent-permit/blob/main/docs/mcp-setup-scan.md)
+I scanned all 40. [Here's the data →](https://github.com/MyckasP/agent-permit/blob/main/docs/mcp-setup-scan.md)
 
 ---
 
@@ -60,7 +62,7 @@ I went through all 40. [Here's the data →](https://github.com/MyckasP/agent-pe
 
 ## Background
 
-Most of my earlier code went into game-server infrastructure — hosting panels, Pterodactyl themes, and the unglamorous glue that keeps a Minecraft community online. These days I'd rather build the small tool that removes a whole category of doubt.
+A lot of my earlier code went into game-server infrastructure — hosting panels, Pterodactyl themes, and the unglamorous glue that keeps a Minecraft community online. These days I'd rather build the small tool that removes a whole category of doubt.
 
 ## Elsewhere
 
