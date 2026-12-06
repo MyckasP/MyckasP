@@ -93,12 +93,18 @@ me.say_hi()
 </h2>
 
 <div align="center">
-<a href="https://github.com/myckasp/building">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=myckasp&repo=PROJECT1&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<a href="https://github.com/MyckasP/agent-permit">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MyckasP&repo=agent-permit&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </a>
-<a href="https://github.com/myckasp/building">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOURUSERNAME&repo=PROJECT2&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<a href="https://github.com/MyckasP/Aster-Web">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MyckasP&repo=Aster-Web&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </a>
+</div>
+
+<div align="center">
+
+**[agent-permit](https://github.com/MyckasP/agent-permit)** — install a skill, get the receipt first. Grades what an AI agent skill or MCP server can actually do before it runs. `npx github:MyckasP/agent-permit ./my-skill`
+
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
