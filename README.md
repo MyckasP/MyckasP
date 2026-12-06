@@ -13,6 +13,7 @@
 I'm **Mickas**, a self-taught developer in Denmark. I build small, sharp tools for the AI agent stack — mostly the part between *"this looks useful"* and *"okay, run it."*
 
 **Currently:** [agent-permit](https://github.com/MyckasP/agent-permit) — install a skill, get the receipt first.
+**Also building:** [Aster Client](https://aster.flyfiles.one) — a free Minecraft launcher for Windows.
 
 ---
 
@@ -43,13 +44,12 @@ I scanned all 40. [Here's the data →](https://github.com/MyckasP/agent-permit/
 
 ## Aster Client
 
-Not everything I ship is a library. [**Aster Client**](https://aster.flyfiles.one) is a free Minecraft launcher: every version Mojang ships, Forge, NeoForge, Fabric, Quilt and OptiFine, CurseForge and Modrinth built in, and each instance keeps its own mods and Java.
+Not everything I ship is a library. [**Aster Client**](https://aster.flyfiles.one) is a free Minecraft launcher: every version Mojang ships, plus Forge, NeoForge, Fabric, Quilt and OptiFine. CurseForge and Modrinth are built in, and each instance keeps its own mods and Java.
 
 Windows today, macOS and Linux on the way. Closed source, no ads, no paid tier.
 
 <div align="center">
   <a href="https://aster.flyfiles.one"><img alt="Download Aster Client" src="https://img.shields.io/badge/download-Aster_Client-62B47A?style=flat-square&logo=minecraft&logoColor=white"></a>
-  <a href="https://aster.flyfiles.one"><img alt="Aster Client website" src="https://img.shields.io/badge/site-aster.flyfiles.one-0b0f17?style=flat-square&logo=googlechrome&logoColor=white"></a>
 </div>
 
 ---
