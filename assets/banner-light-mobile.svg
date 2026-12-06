@@ -24,10 +24,9 @@
   <ellipse cx="520" cy="20" rx="320" ry="200" fill="url(#glow)"/>
 
   <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif">
-    <text x="40" y="48" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2" fill="#667085">MICKAS · DENMARK · @MYCKASP</text>
-    <text x="40" y="128" font-size="52" font-weight="700" letter-spacing="-1.2" fill="#0b1020">I build tools for</text>
-    <text x="40" y="184" font-size="52" font-weight="700" letter-spacing="-1.2" fill="url(#accent)">the agent era.</text>
-    <text x="40" y="226" font-size="20" fill="#4b5365">Creator of agent-permit — a capability review</text>
-    <text x="40" y="252" font-size="20" fill="#4b5365">for AI agent skills and MCP servers.</text>
+    <text x="40" y="120" font-size="54" font-weight="700" letter-spacing="-1.2" fill="#0b1020">I build tools for</text>
+    <text x="40" y="180" font-size="54" font-weight="700" letter-spacing="-1.2" fill="url(#accent)">the agent era.</text>
+    <text x="40" y="224" font-size="24" fill="#4b5365">agent-permit — a capability review</text>
+    <text x="40" y="252" font-size="24" fill="#4b5365">for AI agent skills and MCP servers.</text>
   </g>
 </svg>

@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-dark-mobile.svg">
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-light-mobile.svg">
+    <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-dark-mobile.svg">
+    <source media="(max-width: 900px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-light.svg">
     <img src="https://raw.githubusercontent.com/MyckasP/MyckasP/main/assets/banner-dark.svg" alt="Mickas — I build tools for the agent era" width="100%">
