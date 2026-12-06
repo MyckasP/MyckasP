@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Mickas — I build tools for the agent era</title>
+  <desc id="desc">Creator of agent-permit, a capability review for AI agent skills and MCP servers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080a10"/>
+      <stop offset="1" stop-color="#0d1320"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5f6d" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ff5f6d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1b2332" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8a94"/>
+      <stop offset="1" stop-color="#ff5f6d"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)" opacity="0.55"/>
+  <ellipse cx="1030" cy="110" rx="500" ry="300" fill="url(#glow)"/>
+
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif">
+    <text x="72" y="86" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" letter-spacing="2.4" fill="#8b94a7">MICKAS · DENMARK · @MYCKASP</text>
+    <text x="72" y="188" font-size="60" font-weight="700" letter-spacing="-1.4" fill="#eef1f7">I build tools for the</text>
+    <text x="72" y="254" font-size="60" font-weight="700" letter-spacing="-1.4" fill="url(#accent)">agent era.</text>
+    <text x="72" y="300" font-size="19" fill="#c6cede">Creator of agent-permit — a capability review for AI agent</text>
+    <text x="72" y="328" font-size="19" fill="#c6cede">skills and MCP servers, before they run.</text>
+  </g>
+
+  <g transform="rotate(-4 1068 180)" filter="url(#shadow)">
+    <rect x="920" y="48" width="296" height="264" rx="14" fill="#f3f1ea"/>
+    <rect x="920" y="48" width="296" height="36" rx="14" fill="#eae7dd"/>
+    <rect x="920" y="66" width="296" height="18" fill="#eae7dd"/>
+    <text x="938" y="72" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#4b4e55">AGENT-PERMIT</text>
+    <text x="1198" y="72" text-anchor="end" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1" fill="#8a8d94">STATIC REVIEW</text>
+    <line x1="938" y1="100" x2="1198" y2="100" stroke="#d8d4c8" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="938" y="124" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.5" fill="#8a8d94">TARGET</text>
+    <text x="938" y="146" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#1a1c22">./risky-skill</text>
+    <line x1="938" y1="162" x2="1198" y2="162" stroke="#d8d4c8" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="974" cy="203" r="33" fill="#e5484d"/>
+    <text x="974" y="217" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">F</text>
+    <text x="1024" y="195" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#14161c">0 / 100</text>
+    <text x="1024" y="217" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6b6e75">do not install blindly</text>
+    <rect x="938" y="236" width="47" height="26" rx="13" fill="#f8f6f1" stroke="#ddd9cd"/>
+    <rect x="991" y="236" width="59" height="26" rx="13" fill="#f8f6f1" stroke="#ddd9cd"/>
+    <rect x="1056" y="236" width="59" height="26" rx="13" fill="#f8f6f1" stroke="#ddd9cd"/>
+    <rect x="1121" y="236" width="52" height="26" rx="13" fill="#f8f6f1" stroke="#ddd9cd"/>
+    <text x="961.5" y="253" text-anchor="middle" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.4" fill="#5c5f66">shell</text>
+    <text x="1020.5" y="253" text-anchor="middle" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.4" fill="#5c5f66">network</text>
+    <text x="1085.5" y="253" text-anchor="middle" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.4" fill="#5c5f66">secrets</text>
+    <text x="1147" y="253" text-anchor="middle" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.4" fill="#5c5f66">delete</text>
+    <line x1="938" y1="280" x2="1198" y2="280" stroke="#d8d4c8" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="943" cy="296" r="3.2" fill="#1f9d6a"/>
+    <text x="953" y="300" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#5c5f66">static review · nothing executed</text>
+  </g>
+</svg>
