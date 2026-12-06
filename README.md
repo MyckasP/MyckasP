@@ -23,7 +23,7 @@ AI agent skills and MCP servers are installed with one line, usually copied from
 [**agent-permit**](https://github.com/MyckasP/agent-permit) reads the skill first and grades what it can actually do — run shell commands, reach the network, read credentials, delete files, phone home — before any of it runs.
 
 ```bash
-npx github:MyckasP/agent-permit ./my-skill
+npx @myckasp/agent-permit ./my-skill
 ```
 
 <div align="center">
@@ -38,6 +38,19 @@ npx github:MyckasP/agent-permit ./my-skill
 > **0 of the 14** one-line `npx`/`uvx` installs pin a version.
 
 I scanned all 40. [Here's the data →](https://github.com/MyckasP/agent-permit/blob/main/docs/mcp-setup-scan.md)
+
+---
+
+## Aster Client
+
+Not everything I ship is a library. [**Aster Client**](https://aster.flyfiles.one) is a free Minecraft launcher: every version Mojang ships, Forge, NeoForge, Fabric, Quilt and OptiFine, CurseForge and Modrinth built in, and each instance keeps its own mods and Java.
+
+Windows today, macOS and Linux on the way. Closed source, no ads, no paid tier.
+
+<div align="center">
+  <a href="https://aster.flyfiles.one"><img alt="Download Aster Client" src="https://img.shields.io/badge/download-Aster_Client-62B47A?style=flat-square&logo=minecraft&logoColor=white"></a>
+  <a href="https://aster.flyfiles.one"><img alt="Aster Client website" src="https://img.shields.io/badge/site-aster.flyfiles.one-0b0f17?style=flat-square&logo=googlechrome&logoColor=white"></a>
+</div>
 
 ---
 
